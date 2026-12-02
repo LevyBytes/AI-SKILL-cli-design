@@ -1,8 +1,6 @@
 # CLI Design References - Index
 
-Start here. Each component is a self-contained, original guide. Load only what the task
-needs (progressive disclosure). Metadata: [topics.json](topics.json) (topic → file + keywords). Guidance gives
-equal weight to Unix/POSIX and Windows/PowerShell and flags divergences.
+Start here. Each component is a self-contained, original guide. Load only what the task needs (progressive disclosure). Metadata: [topics.json](topics.json) (topic → file + keywords). Guidance gives equal weight to Unix/POSIX and Windows/PowerShell and flags divergences.
 
 | Component | Open when |
 | --- | --- |
@@ -22,22 +20,16 @@ equal weight to Unix/POSIX and Windows/PowerShell and flags divergences.
 | [accessibility-and-i18n.md](accessibility-and-i18n.md) | Open when making CLI output accessible to screen readers, usable without color, or safe across locales and display widths. |
 | [testing-cli-ux.md](testing-cli-ux.md) | Open when testing CLI exit codes, stdout, stderr, JSON output, or behavior in terminals, pipelines, and CI. |
 | [cli-design-review.md](cli-design-review.md) | Open when reviewing an existing CLI against a design checklist and reporting findings by severity. |
-| [languages.md](languages.md) | Open when you need a language version of this skill's references other than English. |
 
 ## Reading paths
 
-- **New CLI from scratch:** subcommands-and-command-shape → arguments-and-flags → help-and-usage →
-  output-and-formatting → errors-and-exit-codes; read option-parsing-and-platforms for parsing, and discovery-completion-and-docs for suggestions, completion, or documentation.
+- **New CLI from scratch:** subcommands-and-command-shape → arguments-and-flags → help-and-usage → output-and-formatting → errors-and-exit-codes; read option-parsing-and-platforms for parsing, and discovery-completion-and-docs for suggestions, completion, or documentation.
 - **Reviewing an existing CLI:** start at cli-design-review.md and follow its links.
-- **Output/automation focus:** streams-and-piping → output-and-formatting → color-and-styling →
-  progress-and-feedback.
-- **Safety/automation focus:** prompts-and-confirmation → interactivity-tty-and-ci →
-  config-env-and-precedence.
+- **Output/automation focus:** streams-and-piping → output-and-formatting → color-and-styling → progress-and-feedback.
+- **Safety/automation focus:** prompts-and-confirmation → interactivity-tty-and-ci → config-env-and-precedence.
 
 ## Source disagreements (reconciled in the components)
 
 - **Command word order:** noun-verb/area-grouping recommended; verb-noun is a noted alternative.
-- **Exit codes:** layered model — binary baseline, small documented set, reserved codes, optional
-  richer codes (reconciles the minimal and granular approaches).
-- **Success output:** context-dependent — confirm on a TTY, quiet when piped (reconciles the
-  confirm-for-humans and silent-for-scripts approaches).
+- **Exit codes:** a layered model: binary baseline, small documented set, reserved codes, optional richer codes (reconciles the minimal and granular approaches).
+- **Success output:** context-dependent: confirm on a TTY, quiet when piped (reconciles the confirm-for-humans and silent-for-scripts approaches).

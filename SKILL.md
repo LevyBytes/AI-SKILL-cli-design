@@ -31,10 +31,6 @@ Choose the reference for the command-line design or review task. Preserve the do
 
 Open the [reference index](references/INDEX.md) or [topic catalog](references/topics.json) for broader topic lookup.
 
-# Language Translations
-
-[Reference Language Selection](references/languages.md)
-
 # Context For Open Source
 
 Skill reference documentation is interpreted content for use in open source projects. Check against [official documentation sources](https://www.gnu.org/prep/standards/html_node/Command_002dLine-Interfaces) when dealing with defects or issues that may come up from interpreting this skill's references.

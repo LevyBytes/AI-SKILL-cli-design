@@ -81,11 +81,6 @@
       "topic": "CLI Design Review Checklist",
       "file": "references/cli-design-review.md",
       "summary": "Open when reviewing an existing CLI against a design checklist and reporting findings by severity.",
-      "keywords": ["review", "checklist", "audit", "severity", "verification"]},
-    {
-      "topic": "Reference Language Selection",
-      "file": "references/languages.md",
-      "summary": "Open when you need a language version of this skill's references other than English.",
-      "keywords": ["reference language", "translated references", "language selection"]}
+      "keywords": ["review", "checklist", "audit", "severity", "verification"]}
   ]
 }

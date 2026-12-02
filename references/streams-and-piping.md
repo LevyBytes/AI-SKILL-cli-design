@@ -6,6 +6,8 @@ stderr, and `-` means "use a stream." Designing for pipes is what makes a CLI a 
 **When this applies:** deciding what goes to stdout vs stderr, supporting pipelines, reading piped
 input, or the `-` operand.
 
+Spanish version: [Flujos y tuberías](es/streams-and-piping.md).
+
 ## Principles
 
 - **stdout = the program's data; stderr = messages about the program** (logs, progress,
